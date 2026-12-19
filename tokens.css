@@ -1,0 +1,63 @@
+/* ============================================================
+   Hungry Tum — Canonical Brand Tokens
+   Single source of truth for all HT products.
+
+   Usage: @import this file at the top of your globals.css
+          (adjust the relative path as needed)
+   ============================================================ */
+
+:root {
+
+  /* ---- Palette ------------------------------------------- */
+
+  --ht-orange:        #ff8c42;   /* brand colour — customer-facing / marketing */
+  --ht-orange-dark:   #e67e3b;   /* hover / pressed state     */
+  --ht-orange-light:  #fff0e5;   /* soft tinted background    */
+
+  --ht-purple:        #8B5CF6;   /* primary — admin / internal tools  */
+  --ht-purple-deep:   #7C3AED;   /* hover / pressed state     */
+  --ht-purple-muted:  #C4B5FD;   /* subtle icons / text       */
+  --ht-purple-soft:   #EDE9FE;   /* badge bg / hover tints    */
+  --ht-purple-bg:     #faf9ff;   /* page bg with violet cast  */
+
+  --ht-green:         #27ae60;   /* success / positive        */
+  --ht-red:           #e74c3c;   /* danger / destructive      */
+  --ht-amber:         #f59e0b;   /* warning                   */
+
+  --ht-canvas:        #fdfdf9;   /* page background           */
+  --ht-cream:         #fdf8f1;   /* slightly warmer off-white */
+  --ht-ink:           #111827;   /* primary text              */
+  --ht-muted:         #6b7280;   /* secondary / muted text    */
+  --ht-border:        #e5e7eb;   /* borders and dividers      */
+
+  /* ---- Semantic aliases ---------------------------------- */
+
+  /* Primary = purple (admin / internal UI)                  */
+  --ht-primary:         var(--ht-purple);
+  --ht-primary-dark:    var(--ht-purple-deep);
+  --ht-primary-light:   var(--ht-purple-soft);
+  --ht-primary-text:    #ffffff;  /* text on --ht-primary bg  */
+
+  /* Accent = orange (customer-facing brand CTA)             */
+  --ht-accent:          var(--ht-orange);
+  --ht-accent-deep:     var(--ht-orange-dark);
+  --ht-accent-soft:     var(--ht-orange-light);
+
+  --ht-success:         var(--ht-green);
+  --ht-danger:          var(--ht-red);
+  --ht-warning:         var(--ht-amber);
+  --ht-background:      var(--ht-canvas);
+
+  /* ---- Typography --------------------------------------- */
+
+  --ht-font:      'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --ht-font-mono: ui-monospace, 'Cascadia Code', 'Fira Code', monospace;
+
+  /* ---- Spacing / Radius --------------------------------- */
+
+  --ht-radius-sm:   0.25rem;
+  --ht-radius:      0.5rem;
+  --ht-radius-md:   0.75rem;
+  --ht-radius-lg:   1rem;
+  --ht-radius-xl:   1.5rem;
+}
